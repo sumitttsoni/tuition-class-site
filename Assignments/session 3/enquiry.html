@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admission Enquiry - Bright Future Tuition Classes</title>
+</head>
+<body>
+    <h1>Admission Enquiry</h1>
+
+    <form method="get" action="">
+        <p>
+            <label for="studentName">Student Name:</label>
+            <input type="text" id="studentName" name="studentName" required minlength="3" pattern="[A-Za-z ]+">
+        </p>
+        <p>
+            <label for="parentEmail">Parent Email:</label>
+            <input type="email" id="parentEmail" name="parentEmail" required pattern="[^@ ]+@[^@ ]+\.[a-z]{2,}">
+        </p>
+        <p>
+            <label for="parentPhone">Parent Phone:</label>
+            <input type="tel" id="parentPhone" name="parentPhone" required maxlength="10" pattern="[0-9]{10}">
+        </p>
+        <p>
+            <label for="age">Age:</label>
+            <input type="number" id="age" name="age" required min="5" max="18">
+        </p>
+        <p>
+            <label for="subject">Subject :</label>
+            <select name="subject" id="subject" required>
+                <option value="">Choose a subject</option>
+                <option value="Mathematics">Mathematics </option>
+                <option value="Science">Science </option>
+                <option value="English">English </option>
+                <option value="Social Science">Social Science</option>
+                <option value="Computer">Computer</option>
+            </select>
+        </p>
+        <p>
+            <label for="mode">Mode :</label>
+            <input type="radio" id="mode" name="mode" value="Online" required>Online
+            <input type="radio" id="mode" name="mode" value="Offline">Offline
+        </p>
+        <p>
+            <label for="message">Message</label>
+            <textarea name="message" id="message" rows="4" cols="40"></textarea>
+        </p>
+        <p>
+            <button type="submit">Send Enquiry</button>
+            <button type="reset">Reset</button>
+        </p>
+
+    </form>
+</body>
+</html>
